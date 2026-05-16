@@ -14,7 +14,9 @@ npm run dev
 1. Crie um repositorio novo no GitHub.
 2. Copie o conteudo desta pasta para a raiz do repositorio.
 3. Envie para a branch `main`.
-4. Em `Settings > Pages`, selecione `GitHub Actions` como fonte de publicacao.
-5. O workflow em `.github/workflows/deploy.yml` faz o build e publica o site automaticamente.
+4. Em `Settings > Pages`, use uma destas opcoes:
+   - `GitHub Actions`, usando o workflow em `.github/workflows/deploy.yml`; ou
+   - `Deploy from a branch`, com `main` e pasta `/docs`.
+5. O build do Vite gera a pasta `docs/`, pronta para o modo de publicacao por branch.
 
 O projeto usa `base: "./"` no Vite para funcionar tanto em repositorios de projeto quanto em dominios customizados.
