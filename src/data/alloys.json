@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "source": "TerraFirmaGreg-Modern",
+  "unit": {
+    "barMb": 144,
+    "description": "Cada barra/ingot equivale a 144 mB."
+  },
+  "bars": [
+    { "id": "tfc:copper", "name": "Copper", "mbPerBar": 144, "type": "base_metal" },
+    { "id": "tfc:tin", "name": "Tin", "mbPerBar": 144, "type": "base_metal" },
+    { "id": "tfc:zinc", "name": "Zinc", "mbPerBar": 144, "type": "base_metal" },
+    { "id": "tfc:bismuth", "name": "Bismuth", "mbPerBar": 144, "type": "base_metal" },
+    { "id": "tfc:silver", "name": "Silver", "mbPerBar": 144, "type": "base_metal" },
+    { "id": "tfc:gold", "name": "Gold", "mbPerBar": 144, "type": "base_metal" },
+    { "id": "tfc:nickel", "name": "Nickel", "mbPerBar": 144, "type": "base_metal" },
+    { "id": "tfc:cast_iron", "name": "Cast Iron", "mbPerBar": 144, "type": "base_metal" },
+    { "id": "tfg:lead", "name": "Lead", "mbPerBar": 144, "type": "base_metal" },
+    { "id": "tfg:redstone", "name": "Redstone", "mbPerBar": 144, "type": "material" },
+    { "id": "tfg:cobalt", "name": "Cobalt", "mbPerBar": 144, "type": "base_metal" },
+    { "id": "tfg:aluminium_silicate", "name": "Aluminium Silicate", "mbPerBar": 144, "type": "material" },
+    { "id": "tfc:bronze", "name": "Bronze", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfc:brass", "name": "Brass", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfc:bismuth_bronze", "name": "Bismuth Bronze", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfc:black_bronze", "name": "Black Bronze", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfc:rose_gold", "name": "Rose Gold", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfc:sterling_silver", "name": "Sterling Silver", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfg:red_alloy", "name": "Red Alloy", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfg:tin_alloy", "name": "Tin Alloy", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfg:invar", "name": "Invar", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfg:potin", "name": "Potin", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfg:cobalt_brass", "name": "Cobalt Brass", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfg:weak_red_steel", "name": "Weak Red Steel", "mbPerBar": 144, "type": "mixing_alloy" },
+    { "id": "tfg:weak_blue_steel", "name": "Weak Blue Steel", "mbPerBar": 144, "type": "mixing_alloy" },
+    { "id": "tfc:black_steel", "name": "Black Steel", "mbPerBar": 144, "type": "alloy" },
+    { "id": "tfc:steel", "name": "Steel", "mbPerBar": 144, "type": "alloy" }
+  ],
+  "alloys": [
+    {
+      "id": "tfc:bronze",
+      "name": "Bronze",
+      "recipeType": "tfc_alloy",
+      "components": [
+        { "barId": "tfc:copper", "name": "Copper", "minPercent": 70, "maxPercent": 80, "recommendedPercent": 75 },
+        { "barId": "tfc:tin", "name": "Tin", "minPercent": 20, "maxPercent": 30, "recommendedPercent": 25 }
+      ]
+    },
+    {
+      "id": "tfc:brass",
+      "name": "Brass",
+      "recipeType": "tfc_alloy",
+      "components": [
+        { "barId": "tfc:copper", "name": "Copper", "minPercent": 70, "maxPercent": 80, "recommendedPercent": 75 },
+        { "barId": "tfc:zinc", "name": "Zinc", "minPercent": 20, "maxPercent": 30, "recommendedPercent": 25 }
+      ]
+    },
+    {
+      "id": "tfg:red_alloy",
+      "name": "Red Alloy",
+      "recipeType": "tfc_alloy",
+      "components": [
+        { "barId": "tfg:redstone", "name": "Redstone", "minPercent": 75, "maxPercent": 85, "recommendedPercent": 80 },
+        { "barId": "tfc:copper", "name": "Copper", "minPercent": 15, "maxPercent": 25, "recommendedPercent": 20 }
+      ]
+    },
+    {
+      "id": "tfg:tin_alloy",
+      "name": "Tin Alloy",
+      "recipeType": "tfc_alloy",
+      "components": [
+        { "barId": "tfc:tin", "name": "Tin", "minPercent": 45, "maxPercent": 55, "recommendedPercent": 50 },
+        { "barId": "tfc:cast_iron", "name": "Cast Iron", "minPercent": 45, "maxPercent": 55, "recommendedPercent": 50 }
+      ]
+    },
+    {
+      "id": "tfg:invar",
+      "name": "Invar",
+      "recipeType": "tfc_alloy",
+      "components": [
+        { "barId": "tfc:nickel", "name": "Nickel", "minPercent": 30, "maxPercent": 40, "recommendedPercent": 35 },
+        { "barId": "tfc:cast_iron", "name": "Cast Iron", "minPercent": 60, "maxPercent": 70, "recommendedPercent": 65 }
+      ]
+    },
+    {
+      "id": "tfg:potin",
+      "name": "Potin",
+      "recipeType": "tfc_alloy",
+      "components": [
+        { "barId": "tfc:copper", "name": "Copper", "minPercent": 63, "maxPercent": 69, "recommendedPercent": 66 },
+        { "barId": "tfc:tin", "name": "Tin", "minPercent": 19, "maxPercent": 25, "recommendedPercent": 22 },
+        { "barId": "tfg:lead", "name": "Lead", "minPercent": 8, "maxPercent": 14, "recommendedPercent": 11 }
+      ]
+    },
+    {
+      "id": "tfg:cobalt_brass",
+      "name": "Cobalt Brass",
+      "recipeType": "tfc_alloy",
+      "components": [
+        { "barId": "tfc:brass", "name": "Brass", "minPercent": 74, "maxPercent": 81, "recommendedPercent": 77.5 },
+        { "barId": "tfg:cobalt", "name": "Cobalt", "minPercent": 8, "maxPercent": 14, "recommendedPercent": 11 },
+        { "barId": "tfg:aluminium_silicate", "name": "Aluminium Silicate", "minPercent": 8, "maxPercent": 14, "recommendedPercent": 11 }
+      ]
+    },
+    {
+      "id": "tfc:bismuth_bronze",
+      "name": "Bismuth Bronze",
+      "recipeType": "tfc_alloy",
+      "components": [
+        { "barId": "tfc:zinc", "name": "Zinc", "minPercent": 20, "maxPercent": 30, "recommendedPercent": 25 },
+        { "barId": "tfc:copper", "name": "Copper", "minPercent": 50, "maxPercent": 65, "recommendedPercent": 57.5 },
+        { "barId": "tfc:bismuth", "name": "Bismuth", "minPercent": 10, "maxPercent": 20, "recommendedPercent": 15 }
+      ]
+    },
+    {
+      "id": "tfc:black_bronze",
+      "name": "Black Bronze",
+      "recipeType": "tfc_alloy",
+      "components": [
+        { "barId": "tfc:copper", "name": "Copper", "minPercent": 50, "maxPercent": 70, "recommendedPercent": 60 },
+        { "barId": "tfc:silver", "name": "Silver", "minPercent": 10, "maxPercent": 25, "recommendedPercent": 17.5 },
+        { "barId": "tfc:gold", "name": "Gold", "minPercent": 10, "maxPercent": 25, "recommendedPercent": 17.5 }
+      ]
+    },
+    {
+      "id": "tfc:rose_gold",
+      "name": "Rose Gold",
+      "recipeType": "tfc_alloy",
+      "components": [
+        { "barId": "tfc:copper", "name": "Copper", "minPercent": 15, "maxPercent": 30, "recommendedPercent": 22.5 },
+        { "barId": "tfc:gold", "name": "Gold", "minPercent": 70, "maxPercent": 85, "recommendedPercent": 77.5 }
+      ]
+    },
+    {
+      "id": "tfc:sterling_silver",
+      "name": "Sterling Silver",
+      "recipeType": "tfc_alloy",
+      "components": [
+        { "barId": "tfc:copper", "name": "Copper", "minPercent": 20, "maxPercent": 40, "recommendedPercent": 30 },
+        { "barId": "tfc:silver", "name": "Silver", "minPercent": 60, "maxPercent": 80, "recommendedPercent": 70 }
+      ]
+    }
+  ],
+  "mixingAlloys": [
+    {
+      "id": "tfg:weak_red_steel",
+      "name": "Weak Red Steel",
+      "recipeType": "mixing",
+      "components": [
+        { "barId": "tfc:black_steel", "name": "Black Steel", "parts": 4, "percent": 50 },
+        { "barId": "tfc:steel", "name": "Steel", "parts": 2, "percent": 25 },
+        { "barId": "tfc:brass", "name": "Brass", "parts": 1, "percent": 12.5 },
+        { "barId": "tfc:rose_gold", "name": "Rose Gold", "parts": 1, "percent": 12.5 }
+      ]
+    },
+    {
+      "id": "tfg:weak_blue_steel",
+      "name": "Weak Blue Steel",
+      "recipeType": "mixing",
+      "components": [
+        { "barId": "tfc:black_steel", "name": "Black Steel", "parts": 4, "percent": 50 },
+        { "barId": "tfc:steel", "name": "Steel", "parts": 2, "percent": 25 },
+        { "barId": "tfc:bismuth_bronze", "name": "Bismuth Bronze", "parts": 1, "percent": 12.5 },
+        { "barId": "tfc:sterling_silver", "name": "Sterling Silver", "parts": 1, "percent": 12.5 }
+      ]
+    }
+  ]
+}
